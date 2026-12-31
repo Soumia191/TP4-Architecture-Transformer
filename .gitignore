@@ -1,0 +1,39 @@
+# Environnement virtuel
+.venv/
+venv/
+env/
+
+# Fichiers sources du cours et dataset (exclus du dépôt public)
+architecture_transformer.ipynb
+Architecture Transformers Pr YOUSSFI V2.pdf
+individual+household+electric+power+consumption.zip
+household_power_consumption.txt
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Poids de modèles et fichiers volumineux générés
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Fichiers temporaires et journaux
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
